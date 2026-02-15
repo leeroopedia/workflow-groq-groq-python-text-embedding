@@ -1,0 +1,21 @@
+# Default configuration for the Groq Text Embedding workflow.
+
+# Embedding model identifier.
+model: "nomic-embed-text-v1.5"
+
+# Vector encoding format: "float" (standard) or "base64".
+encoding_format: "float"
+
+# Client settings
+client:
+  # Max automatic retries for transient failures.
+  max_retries: 2
+  # Request timeout in seconds (null = SDK default).
+  timeout: null
+
+# Input preparation
+input:
+  # Approximate max tokens per chunk when splitting long texts.
+  max_chunk_tokens: 8192
+  # Token overlap between consecutive chunks.
+  chunk_overlap: 200
